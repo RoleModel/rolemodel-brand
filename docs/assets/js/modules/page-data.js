@@ -159,20 +159,29 @@ export const PAGE_DATA = {
         name: "Space Grotesk",
         note: "Used for all text in Academy brand contexts.",
         role: "Display & UI",
-        weights: [300, 400, 500, 600, 700],
+        weights: [
+          300,
+          400,
+          500,
+          600,
+          700,
+        ],
       },
       {
         googleUrl: "https://fonts.google.com/specimen/Geist+Mono",
         name: "Geist Mono",
         note: "Always uppercase in UI. Used for labels, metadata, and code.",
         role: "Mono Caps / Code",
-        weights: [400, 600, 700],
+        weights: [
+          400,
+          600,
+          700,
+        ],
       },
     ],
     gridCols: 6,
     imagery: _repoImageEntries(ACADEMY_IMAGERY_FILES, "academy"),
-    imageryIntro:
-      "Academy imagery is built on handcrafted 3D clay-style renders—tactile, playful, and unmistakably made by hand. Every icon and scene reinforces the craftsmanship metaphor at the heart of the Academy.",
+    imageryIntro: "Academy imagery is built on handcrafted 3D clay-style renders—tactile, playful, and unmistakably made by hand. Every icon and scene reinforces the craftsmanship metaphor at the heart of the Academy.",
     logoRules: [
       {
         desc: "Never display the icon smaller than 50 px.",
@@ -213,8 +222,7 @@ export const PAGE_DATA = {
         svgHref: `${BRAND_ASSET_BASE}/logos/academy/academy-icon.svg`,
       },
     ],
-    zipUrl:
-      "https://github.com/RoleModel/rolemodel-brand/releases/latest/download/academy-logos.zip",
+    zipUrl: "https://github.com/RoleModel/rolemodel-brand/releases/latest/download/academy-logos.zip",
   },
   lightningcad: {
     aseUrl: "../downloads/lightningcad-colors.ase",
@@ -256,20 +264,28 @@ export const PAGE_DATA = {
         name: "DM Sans",
         note: "Same font family as RoleModel Software.",
         role: "Display & UI",
-        weights: [400, 500, 600, 700],
+        weights: [
+          400,
+          500,
+          600,
+          700,
+        ],
       },
       {
         googleUrl: "https://fonts.google.com/specimen/Geist+Mono",
         name: "Geist Mono",
         note: "Always uppercase in UI. Used for labels, metadata, and code.",
         role: "Mono Caps / Code",
-        weights: [400, 600, 700],
+        weights: [
+          400,
+          600,
+          700,
+        ],
       },
     ],
     gridCols: 6,
     imagery: _imageEntries(ROLEMODEL_IMAGERY),
-    imageryIntro:
-      "LightningCAD imagery leans on the RoleModel photography library—real projects, real people—paired with clean product UI captures of the design tools themselves.",
+    imageryIntro: "LightningCAD imagery leans on the RoleModel photography library—real projects, real people—paired with clean product UI captures of the design tools themselves.",
     logoRules: [
       {
         desc: "Never display the icon smaller than 50 px.",
@@ -303,8 +319,7 @@ export const PAGE_DATA = {
         svgHref: `${BRAND_ASSET_BASE}/logos/lightningcad/lightningcad-logo-white.svg`,
       },
     ],
-    zipUrl:
-      "https://github.com/RoleModel/rolemodel-brand/releases/latest/download/lightningcad-logos.zip",
+    zipUrl: "https://github.com/RoleModel/rolemodel-brand/releases/latest/download/lightningcad-logos.zip",
   },
   optics: {
     aseUrl: "",
@@ -393,8 +408,7 @@ export const PAGE_DATA = {
     fonts: [],
     gridCols: 6,
     imagery: undefined,
-    imageryIntro:
-      "Optics is a code and design system, not a campaign — it has no photography library of its own. Use RoleModel's imagery when a piece needs a photograph.",
+    imageryIntro: "Optics is a code and design system, not a campaign — it has no photography library of its own. Use RoleModel's imagery when a piece needs a photograph.",
     logoRules: [],
     logos: [
       {
@@ -554,20 +568,28 @@ export const PAGE_DATA = {
         name: "DM Sans",
         note: "Variable weight 100–1000. Used at all hierarchy levels.",
         role: "Display & UI",
-        weights: [400, 500, 600, 700],
+        weights: [
+          400,
+          500,
+          600,
+          700,
+        ],
       },
       {
         googleUrl: "https://fonts.google.com/specimen/Geist+Mono",
         name: "Geist Mono",
         note: "Always uppercase in UI. Used for labels, metadata, and code.",
         role: "Mono Caps / Code",
-        weights: [400, 600, 700],
+        weights: [
+          400,
+          600,
+          700,
+        ],
       },
     ],
     gridCols: 6,
     imagery: _imageEntries(ROLEMODEL_IMAGERY),
-    imageryIntro:
-      'Imagery should feel real, grounded, and people-centered—showing the work, the process, and the partnership. Favor authentic moments over stocky "tech" clichés. Choose photos and illustrations that reinforce trust, competence, and momentum.',
+    imageryIntro: "Imagery should feel real, grounded, and people-centered—showing the work, the process, and the partnership. Favor authentic moments over stocky \"tech\" clichés. Choose photos and illustrations that reinforce trust, competence, and momentum.",
     logoRules: [
       {
         desc: "Never display the icon smaller than 50 px.",
@@ -616,12 +638,8 @@ export const PAGE_DATA = {
         text: "Standard's photography is the work itself — desks mid-project, hands on keyboards, notes and screens in progress. Shot candidly and rendered as a halftone in brand ink so the images read as one set rather than a gallery of stock.",
       },
     ],
-    visualStyleImagery: _repoImageEntries(
-      ROLEMODEL_VISUAL_STYLE_IMAGERY_FILES,
-      "rolemodel"
-    ),
-    zipUrl:
-      "https://github.com/RoleModel/rolemodel-brand/releases/latest/download/rolemodel-brand-all.zip",
+    visualStyleImagery: _repoImageEntries(ROLEMODEL_VISUAL_STYLE_IMAGERY_FILES, "rolemodel"),
+    zipUrl: "https://github.com/RoleModel/rolemodel-brand/releases/latest/download/rolemodel-brand-all.zip",
   },
 };
 
@@ -676,8 +694,7 @@ export const TYPE_SCALE = [
     lh: "1.6em",
     ls: "-0.02em",
     name: "Body",
-    sample:
-      "Great software starts with deep understanding. We embed with your team.",
+    sample: "Great software starts with deep understanding. We embed with your team.",
     size: "1.6rem",
     usage: "Main readable text",
     weight: 400,
@@ -697,46 +714,40 @@ export const TYPE_SCALE = [
 // ---- Voice concepts — sourced from the RoleModel Way + core values + approach ----
 export const VOICE_CONCEPTS = [
   {
-    description:
-      "Strong positions, grounded in values and earned experience rather than authority. Name what we're not before what we are; name uncertainty plainly, then assert the method.",
+    description: "Strong positions, grounded in values and earned experience rather than authority. Name what we're not before what we are; name uncertainty plainly, then assert the method.",
     name: "Humble Confidence",
     practice: [
-      '"The best software projects don\'t start with code"',
-      '"relationship, not recipe"',
-      '"Hope is not a strategy"',
+      "\"The best software projects don't start with code\"",
+      "\"relationship, not recipe\"",
+      "\"Hope is not a strategy\"",
     ],
-    quote:
-      "It's impossible to know exactly how a custom software project will go — but by choosing a shared point on the horizon, we can navigate together.",
+    quote: "It's impossible to know exactly how a custom software project will go — but by choosing a shared point on the horizon, we can navigate together.",
   },
   {
-    description:
-      "Shared ownership of outcomes, not a service transaction. Partners are integral members of the team, and trust is a moral commitment.",
+    description: "Shared ownership of outcomes, not a service transaction. Partners are integral members of the team, and trust is a moral commitment.",
     name: "Trusted Partnership",
     practice: [
-      '"integral members of our development team"',
-      '"navigate together"',
+      "\"integral members of our development team\"",
+      "\"navigate together\"",
     ],
     quote: "Together we build the tailored solution your company needs.",
   },
   {
-    description:
-      "Teach before prescribing. Why comes before how, and complex ideas are made durable through concrete metaphors and named constructs.",
+    description: "Teach before prescribing. Why comes before how, and complex ideas are made durable through concrete metaphors and named constructs.",
     name: "Instructive Clarity",
     practice: [
-      '"Why do we write tests?"',
-      '"Expertise Amplification"',
-      '"Iterative Value"',
+      "\"Why do we write tests?\"",
+      "\"Expertise Amplification\"",
+      "\"Iterative Value\"",
     ],
-    quote:
-      "The best software projects don't start with code — they start with understanding your business.",
+    quote: "The best software projects don't start with code — they start with understanding your business.",
   },
   {
-    description:
-      "No concept left floating. Theory, references, and values resolve into a concrete behavior or a business outcome.",
+    description: "No concept left floating. Theory, references, and values resolve into a concrete behavior or a business outcome.",
     name: "Practical Value",
     practice: [
-      '"Theory can be helpful, but what counts is delivering value for customers."',
-      '"start small, deliver early, build on wins"',
+      "\"Theory can be helpful, but what counts is delivering value for customers.\"",
+      "\"start small, deliver early, build on wins\"",
     ],
     quote: "Real value, not assumptions.",
   },
@@ -745,20 +756,38 @@ export const VOICE_CONCEPTS = [
 // ---- Easing tokens ----
 export const EASING_TOKENS = [
   {
-    cssVar: "--ease-out",
-    desc: "Default transition — fast start, soft landing",
-    name: "Ease Out",
+    cssVar: "--ease-enter",
+    desc: "Default transition — fast start, soft landing. Things arriving.",
+    name: "Enter",
     value: "cubic-bezier(0.16, 1, 0.3, 1)",
   },
   {
-    cssVar: "--ease-in-out",
-    desc: "Heavier transitions, background fades",
-    name: "Ease In-Out",
+    cssVar: "--ease-exit",
+    desc: "Things leaving. Accelerate away — nobody needs to watch it go.",
+    name: "Exit",
+    value: "cubic-bezier(0.55, 0, 1, 0.45)",
+  },
+  {
+    cssVar: "--ease-move",
+    desc: "Already on screen, changing place or size. Symmetrical.",
+    name: "Move",
     value: "cubic-bezier(0.76, 0, 0.24, 1)",
+  },
+  {
+    cssVar: "--ease-emphasis",
+    desc: "A deliberate look-at-me. The only curve allowed to overshoot.",
+    name: "Emphasis",
+    value: "cubic-bezier(0.34, 1.4, 0.64, 1)",
   },
 ];
 
 export const DURATION_TOKENS = [
+  {
+    cssVar: "--duration-instant",
+    name: "Instant",
+    usage: "State flips — a toggle, a checkbox",
+    value: "100ms",
+  },
   {
     cssVar: "--duration-fast",
     name: "Fast",
@@ -776,5 +805,11 @@ export const DURATION_TOKENS = [
     name: "Slow",
     usage: "Background color changes, reveal sequences",
     value: "600ms",
+  },
+  {
+    cssVar: "--duration-deliberate",
+    name: "Deliberate",
+    usage: "Counters and anything asking to be read",
+    value: "900ms",
   },
 ];

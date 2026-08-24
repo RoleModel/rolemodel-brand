@@ -56,6 +56,23 @@
         <div class="ease-grid" id="ease-grid"></div>
       </section>
 
+      <section aria-labelledby="dur-heading">
+        <div class="section-head">
+          <span class="section-label" id="dur-heading">Duration Scale</span>
+          <button class="motion-play" id="dur-play" type="button">
+            Play the scale
+          </button>
+        </div>
+        <p class="section-note">
+          Five steps, each one a decision a component inherits rather than a
+          number it guesses. Play them together — the gap between
+          <em>fast</em> and <em>base</em> is the one that matters most, because
+          it is the difference between a hover and an arrival. Nothing loops:
+          press play, or click a single row, and it runs once.
+        </p>
+        <div class="duration-scale" id="duration-scale"></div>
+      </section>
+
       <section aria-labelledby="principles-heading">
         <span class="section-label" id="principles-heading"
           >Motion Principles</span
@@ -140,6 +157,10 @@
       <code class="ease-card__value">${e.value}</code>
       <p class="ease-card__desc">${e.desc}</p>
     </div>
+    <div class="ease-card__demo" aria-hidden="true">
+      <div class="ease-card__track"></div>
+      <div class="ease-card__marker"></div>
+    </div>
   </article>`;
       };
 
@@ -160,6 +181,65 @@
 `
         ).join("")
       );
+
+      // ---- Duration scale: one bar per step, run once on request ---------
+      //
+      // This section used to loop with `alternate`, which at 100-200ms reads as
+      // a strobe rather than a demonstration — the guard in motion.css was left
+      // behind when it was pulled. It is play-on-demand now: nothing moves
+      // until you ask, so a short duration can never flicker.
+      const durRow = (d) => /* html */ `
+  <article class="duration-row reveal" data-duration="${d.value}" tabindex="0"
+           role="button" aria-label="Play ${d.name}, ${d.value}">
+    <div class="duration-row__head">
+      <span class="duration-row__name">${d.name}</span>
+      <span class="duration-row__value">${d.value}</span>
+    </div>
+    <div class="duration-row__lane">
+      <div class="duration-row__fill"></div>
+    </div>
+    <p class="duration-row__usage">${d.usage}</p>
+  </article>`;
+
+      const scale = document.querySelector("#duration-scale");
+      scale.setHTMLUnsafe(DURATION_TOKENS.map(durRow).join(""));
+
+      // Every bar is driven by the token's own value, so the page cannot
+      // disagree with tokens/brand.json about what `base` means.
+      const runRow = (row) => {
+        const fill = row.querySelector(".duration-row__fill");
+        const ms = Number.parseFloat(row.dataset.duration);
+        fill.getAnimations().forEach((a) => a.cancel());
+        if (reduceMotion) {
+          fill.style.transform = "scaleX(1)";
+          return;
+        }
+        fill.animate(
+          [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }],
+          {
+            duration: ms,
+            easing: getComputedStyle(row).getPropertyValue("--ease-enter").trim(),
+            fill: "forwards",
+          }
+        );
+      };
+
+      const runScale = () => scale.querySelectorAll(".duration-row").forEach(runRow);
+      document.querySelector("#dur-play").addEventListener("click", runScale);
+      scale.addEventListener("click", (e) => {
+        const row = e.target.closest(".duration-row");
+        if (row) runRow(row);
+      });
+      scale.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        const row = e.target.closest(".duration-row");
+        if (!row) return;
+        e.preventDefault();
+        runRow(row);
+      });
+
+      // Reduced motion gets the end state immediately — principle 04.
+      if (reduceMotion) scale.querySelectorAll(".duration-row").forEach(runRow);
 
       staggerReveal(document.querySelectorAll(".reveal"), 0, 60);
       initReveal();

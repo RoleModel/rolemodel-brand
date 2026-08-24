@@ -57,6 +57,28 @@
   --rm-line-height-mono-caps: 1.2em;
   --rm-letter-spacing-mono-caps: 0;
 
+  /* Motion — Duration */
+  --rm-duration-instant: 100ms; /* State flips — a toggle, a checkbox */
+  --rm-duration-fast: 200ms; /* Hover states, icon micromotion */
+  --rm-duration-base: 400ms; /* The default — cards, lower thirds, most enters */
+  --rm-duration-slow: 600ms; /* Large surfaces — sheets, title cards, wipes */
+  --rm-duration-deliberate: 900ms; /* Counters and anything asking to be read */
+
+  /* Motion — Easing */
+  --rm-ease-enter: cubic-bezier(0.16, 1, 0.3, 1); /* Default transition — fast start, soft landing. Things arriving. */
+  --rm-ease-exit: cubic-bezier(0.55, 0, 1, 0.45); /* Things leaving. Accelerate away — nobody needs to watch it go. */
+  --rm-ease-move: cubic-bezier(0.76, 0, 0.24, 1); /* Already on screen, changing place or size. Symmetrical. */
+  --rm-ease-emphasis: cubic-bezier(0.34, 1.4, 0.64, 1); /* A deliberate look-at-me. The only curve allowed to overshoot. */
+
+  /* Motion — Distance */
+  --rm-distance-sm: 8px; /* Nudge — toasts, chips */
+  --rm-distance-md: 24px; /* Default travel for an entering element */
+  --rm-distance-lg: 56px; /* Large surfaces crossing real distance */
+
+  /* Motion — Rhythm */
+  --rm-stagger: 70ms; /* Delay between siblings. ‘One thing at a time’ needs a number; this is it. */
+  --rm-scale-from: 0.96; /* Starting scale for an element that pops in */
+
   /* Logo — Brand icon */
   --rm-logo-brand-icon-min-size: 50px;
   --rm-logo-brand-icon-clear-space: 40%;

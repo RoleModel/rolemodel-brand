@@ -232,12 +232,10 @@
     transform-origin: left center;
     transform: scaleX(0);
     background: var(--page-accent);
-    /* Safety guard: the inline `animation` shorthand in motion.html loops with
-       `alternate`, which at 200ms reads as a rapid, seizure-risk strobe. Force
-       a single forward pass and hold. (Section is being reworked next.) */
-    animation-iteration-count: 1 !important;
-    animation-direction: normal !important;
-    animation-fill-mode: forwards !important;
+    /* No animation is declared here any more. The bars are driven from
+       motion.html with the Web Animations API, once per request — never
+       looping, which is what made the old `alternate` shorthand strobe at
+       100-200ms. Keeping the guard would only hide a regression. */
   }
 
   .duration-row__usage {
@@ -324,4 +322,39 @@
   .duration-row__fill {
     transform: scaleX(1);
   }
+}
+
+/* ============================================================
+   Duration scale — play control
+   ============================================================ */
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.motion-play {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--page-accent);
+  background: none;
+  border: 1px solid currentcolor;
+  border-radius: var(--radius-pill);
+  padding: var(--space-2) var(--space-5);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-enter);
+}
+
+.motion-play:hover,
+.motion-play:focus-visible {
+  background: color-mix(in srgb, var(--page-accent) 12%, transparent);
+}
+
+.duration-row {
+  cursor: pointer;
 }

@@ -1,5 +1,27 @@
 [
-  { "slug": "fast", "cssVar": "--duration-fast", "value": "200ms" },
-  { "slug": "base", "cssVar": "--duration-base", "value": "400ms" },
-  { "slug": "slow", "cssVar": "--duration-slow", "value": "600ms" }
+  {
+    "slug": "instant",
+    "cssVar": "--duration-instant",
+    "value": "100ms"
+  },
+  {
+    "slug": "fast",
+    "cssVar": "--duration-fast",
+    "value": "200ms"
+  },
+  {
+    "slug": "base",
+    "cssVar": "--duration-base",
+    "value": "400ms"
+  },
+  {
+    "slug": "slow",
+    "cssVar": "--duration-slow",
+    "value": "600ms"
+  },
+  {
+    "slug": "deliberate",
+    "cssVar": "--duration-deliberate",
+    "value": "900ms"
+  }
 ]
