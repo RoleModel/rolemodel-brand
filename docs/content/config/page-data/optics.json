@@ -14,23 +14,13 @@
       }
     },
     {
-      "hex": "#336CC1",
-      "cmyk": "",
-      "name": "Primary",
-      "group": "core",
-      "span": {
-        "c": 2,
-        "r": 2
-      }
-    },
-    {
       "hex": "#FF7700",
       "cmyk": "",
       "name": "Optics Orange",
       "group": "accent",
       "span": {
         "c": 1,
-        "r": 1
+        "r": 2
       }
     },
     {
@@ -39,38 +29,8 @@
       "name": "Optics Yellow",
       "group": "accent",
       "span": {
-        "c": 1,
-        "r": 1
-      }
-    },
-    {
-      "hex": "#FFD438",
-      "cmyk": "",
-      "name": "Warning",
-      "group": "accent",
-      "span": {
-        "c": 1,
-        "r": 1
-      }
-    },
-    {
-      "hex": "#6BDB7E",
-      "cmyk": "",
-      "name": "Notice",
-      "group": "accent",
-      "span": {
-        "c": 1,
-        "r": 1
-      }
-    },
-    {
-      "hex": "#FE8585",
-      "cmyk": "",
-      "name": "Danger",
-      "group": "accent",
-      "span": {
-        "c": 1,
-        "r": 1
+        "c": 2,
+        "r": 2
       }
     },
     {
@@ -80,7 +40,7 @@
       "group": "dark",
       "span": {
         "c": 1,
-        "r": 1
+        "r": 2
       }
     }
   ],

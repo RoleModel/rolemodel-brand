@@ -4,16 +4,7 @@
   "icon": "logos/optics/optics-icon.svg",
   "logo": "logos/optics/optics-logo.svg",
   "name": "Optics",
-  "palette": [
-    "#0868F7",
-    "#FACE0A",
-    "#FF7700",
-    "#336CC1",
-    "#6BDB7E",
-    "#FFD438",
-    "#FE8585",
-    "#76797F"
-  ],
+  "palette": ["#0868F7", "#FACE0A", "#FF7700", "#6BDB7E", "#76797F"],
   "primary": "#0868F7",
   "gridRows": 2,
   "sections": ["logo", "color"],

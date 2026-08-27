@@ -214,17 +214,15 @@
           fill.style.transform = "scaleX(1)";
           return;
         }
-        fill.animate(
-          [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }],
-          {
-            duration: ms,
-            easing: getComputedStyle(row).getPropertyValue("--ease-enter").trim(),
-            fill: "forwards",
-          }
-        );
+        fill.animate([{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }], {
+          duration: ms,
+          easing: getComputedStyle(row).getPropertyValue("--ease-enter").trim(),
+          fill: "forwards",
+        });
       };
 
-      const runScale = () => scale.querySelectorAll(".duration-row").forEach(runRow);
+      const runScale = () =>
+        scale.querySelectorAll(".duration-row").forEach(runRow);
       document.querySelector("#dur-play").addEventListener("click", runScale);
       scale.addEventListener("click", (e) => {
         const row = e.target.closest(".duration-row");
